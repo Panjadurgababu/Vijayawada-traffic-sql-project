@@ -1,11 +1,11 @@
-# 🚦 Vijayawada Traffic Analysis – SQL Project
+# Vijayawada Traffic Analysis – SQL Project
 
 This project focuses on analyzing traffic patterns in **Vijayawada**, one of the busiest cities in Andhra Pradesh.  
 Using **MySQL**, this project creates a traffic dataset, builds structured tables, performs queries, and extracts useful insights for understanding congestion patterns.
 
 ---
 
-## 📌 Project Overview
+## Project Overview
 The goal of this project is to:
 - Create a sample traffic dataset for Vijayawada
 - Store and manage the data using MySQL
@@ -25,13 +25,13 @@ This project is ideal for:
 
 ---
 
-## 🗂️ Files in this Repository
+##  Files in this Repository
 
 | `vijayawada_traffic.sql` | Main SQL script (table creation + data + queries) |
 
 ---
 
-## 🛠️ Tools Used
+##  Tools Used
 
 - **MySQL Server**
 - **MySQL Workbench**
@@ -39,7 +39,7 @@ This project is ideal for:
 
 ---
 
-## 📊 Dataset Details
+##  Dataset Details
 
 The dataset contains:
 - Road names  
@@ -52,7 +52,7 @@ This is a **sample dataset created manually for learning & analysis** purposes.
 
 ---
 
-## 🔍 SQL Concepts Used
+##  SQL Concepts Used
 
 This project demonstrates:
 
@@ -89,7 +89,7 @@ This project demonstrates:
 
 ---
 
-## 🚀 How to Run This Project
+##  How to Run This Project
 
 ### **Step 1: Download the SQL File**
 Download `vijayawada_traffic.sql` from this repository.
